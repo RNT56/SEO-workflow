@@ -7,6 +7,20 @@
   </head>
   <body>
     <h1>Duplicate Content Fixture</h1>
-    <p>This fixture reserves duplicate-content coverage for advanced rules.</p>
+    <p>
+      This duplicate content fixture deliberately repeats the same public article body on two crawlable URLs
+      so the scanner can prove that cross-page duplication is detected from observed page content. The page
+      explains how canonical sources, agent instructions, search snippets, and internal links should all point
+      toward one primary resource instead of splitting equivalent text across multiple public destinations.
+      This repeated paragraph is intentionally long enough to clear the word-count threshold used by the
+      deterministic rule and to keep the leading body excerpt identical across the duplicate pair. Search
+      engines and agents should receive one canonical destination for this material, not two competing copies
+      with the same visible message, same purpose, same summary, and same user intent.
+    </p>
+    <p>
+      The remediation should either consolidate the pages, differentiate the content with route-specific
+      value, or publish an owner-approved canonical strategy after review.
+    </p>
+    <p><a href="/copy.html">Read the duplicate copy</a></p>
   </body>
 </html>
